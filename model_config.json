@@ -1,0 +1,12 @@
+{
+    "max_en_len": 20,
+    "max_fr_len": 22,
+    "en_vocab_size": 13637,
+    "fr_vocab_size": 15000,
+    "embedding_dim": 256,
+    "lstm_units": 512,
+    "dropout_rate": 0.4,
+    "best_epoch": 49,
+    "test_accuracy": 0.8895050883293152,
+    "test_loss": 0.5802500247955322
+}
